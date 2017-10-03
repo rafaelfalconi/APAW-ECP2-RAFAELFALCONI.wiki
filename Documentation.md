@@ -15,9 +15,9 @@ Admite varias veces la misma categoria, pero no llamadas sin cateogria o categor
 ### Ejemplo : **POST/category{15:Marketing}**
 Entrada | Respuesta | Respuesta sin categoria
 --------|-----------|------------------------
-categorRank:int| CREATE| BAD_REQUEST(400) 
-categoryTitle:String|(201)  |{"error"="CategoryFieldInvalidException"}
--------------------|--------|--------------------------
+categorRank:int categoryTitle:String| CREATE (201) | BAD_REQUEST(400) {"error"="CategoryFieldInvalidException"}
+
+| |
 
 
 
