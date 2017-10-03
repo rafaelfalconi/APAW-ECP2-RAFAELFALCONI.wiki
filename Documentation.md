@@ -5,5 +5,5 @@
 ***
 
 
-## Etntities
+## Entities
 
