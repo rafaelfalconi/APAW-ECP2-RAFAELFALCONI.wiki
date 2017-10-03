@@ -17,6 +17,7 @@ Entrada | Respuesta | Respuesta sin categoria
 --------|-----------|------------------------
 categorRank:int| CREATE| BAD_REQUEST(400) 
 categoryTitle:String|(201)  |{"error"="CategoryFieldInvalidException"}
+-------------------|--------|--------------------------
 
 
 
