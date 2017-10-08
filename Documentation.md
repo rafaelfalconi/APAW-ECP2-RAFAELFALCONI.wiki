@@ -24,7 +24,7 @@ Ejemplo : **GET/categories/2
 
 Paramaetro | Respuesta | Respuesta si id no existe, id no es long
 -----------|-----------|-------------
---|OK(200) {"id":1564."rank":1,"title":"Marketing"|BAD_REQUEST(400) {"error":"CategoryIdNotFoundException"} {"error":"RequestInvalidException"}
+--|OK(200) {"id":1564."rank":1,"title":"Marketing"}|BAD_REQUEST(400) {"error":"CategoryIdNotFoundException"} {"error":"RequestInvalidException"}
 
 
 
