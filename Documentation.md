@@ -37,10 +37,10 @@ Paramaetro | Respuesta |
 
 ***
 ## Crear una nuevo usuario**POST/users**
-### Ejemplo : **POST/users{15:Rafael,true,1}**
+### Ejemplo : **POST/users{15:Rafael,1}**
 Entrada | Respuesta | Respuesta sin categoria
 --------|-----------|------------------------
-userId:long, userName:String, userActive:boolean, categoryId: long| CREATE (201) | BAD_REQUEST(400) {"error"="CategoryFieldInvalidException"}
+userId:long, userName:String, categoryId: long| CREATE (201) | BAD_REQUEST(400) {"error"="CategoryFieldInvalidException"}
 
 
 
