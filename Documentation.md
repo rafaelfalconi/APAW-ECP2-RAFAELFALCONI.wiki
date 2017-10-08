@@ -20,7 +20,7 @@ categoryId long,categoryRank:int categoryTitle:String| CREATE (201) | BAD_REQUES
 ***
 ## Lee una categoria **GET /categories/{id}**
 
-Ejemplo : **GET/categories/2
+Ejemplo : **GET/categories/1
 
 Paramaetro | Respuesta | Respuesta si id no existe, id no es long
 -----------|-----------|-------------
@@ -29,7 +29,7 @@ Paramaetro | Respuesta | Respuesta si id no existe, id no es long
 ***
 ## Lista de categorias **GET /categories**
 
-Ejemplo : **GET/categories/2
+Ejemplo : **GET/categories
 
 Paramaetro | Respuesta | 
 -----------|-----------|
@@ -41,6 +41,25 @@ Paramaetro | Respuesta |
 Entrada | Respuesta | Respuesta sin categoria
 --------|-----------|------------------------
 userId:long, userName:String, categoryId: long| CREATE (201) | BAD_REQUEST(400) {"error"="CategoryFieldInvalidException"}
+
+***
+## Lee una categoria **GET /categories/{id}**
+
+Ejemplo : **GET/employees/1
+
+Paramaetro | Respuesta | Respuesta si id no existe, id no es long
+-----------|-----------|-------------
+--|OK(200) {"id":1564."surname":"rafael","category":"Marketing"}|BAD_REQUEST(400) {"error":"CategoryIdNotFoundException"} {"error":"RequestInvalidException"}
+
+***
+## Lista de categorias **GET /categories**
+
+Ejemplo : **GET/categories
+
+Paramaetro | Respuesta | 
+-----------|-----------|
+--|OK(200) [{"id":1."surname":"rafael","category":"Marketing"},{"id":2."surname":"Eduardo","category":"Sistemas"}]|
+
 
 
 
