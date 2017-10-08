@@ -26,6 +26,16 @@ Paramaetro | Respuesta | Respuesta si id no existe, id no es long
 -----------|-----------|-------------
 --|OK(200) {"id":1564."rank":1,"title":"Marketing"}|BAD_REQUEST(400) {"error":"CategoryIdNotFoundException"} {"error":"RequestInvalidException"}
 
+***
+## Lee una categoria **GET /categories**
+
+Ejemplo : **GET/categories/2
+
+Paramaetro | Respuesta | 
+-----------|-----------|
+--|OK(200) [{"id":1."rank":1,"title":"Marketing"},{"id":2."rank":2,"title":"Sistemas"}]|
+
+
 
 
 
