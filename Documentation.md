@@ -6,16 +6,26 @@
 
 
 ## Entities
-
+![entidades](https://raw.githubusercontent.com/rafaelfalconi/APAW-ECP2-RAFAELFALCONI/master/docs/ECP-employee-category.png)
 # API Rest
 
-## Crear una nueva categoria **POST/category**
+## Crear una nueva categoria **POST/categories**
 Admite varias veces la misma categoria, pero no llamadas sin cateogria o categoria vacia
 
 ### Ejemplo : **POST/categories{15:Marketing}**
 Entrada | Respuesta | Respuesta sin categoria
 --------|-----------|------------------------
 categorRank:int categoryTitle:String| CREATE (201) | BAD_REQUEST(400) {"error"="CategoryFieldInvalidException"}
+
+***
+## Lee una categoria **GET /categories/{id}**
+
+Ejemplo : **GET/categories/2
+
+Paramaetro | Respuesta | Respuesta si id no existe, id no es long
+-----------|-----------|-------------
+--|OK(200) {"id":1564."rank":1,"title":"Marketing"|BAD_REQUEST(400) {"error":"CategoryIdNotFoundException"} {"error":"RequestInvalidException"}
+
 
 
 
