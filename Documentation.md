@@ -36,7 +36,7 @@ Paramaetro | Respuesta |
 --|OK(200) [{"id":1."rank":1,"title":"Marketing"},{"id":2."rank":2,"title":"Sistemas"}]|
 
 ***
-## Crear una nuevo usuario**POST/users**
+## Crear una nuevo usuario **POST/users**
 ### Ejemplo : **POST/users{15:Rafael,1}**
 Entrada | Respuesta | Respuesta sin categoria
 --------|-----------|------------------------
