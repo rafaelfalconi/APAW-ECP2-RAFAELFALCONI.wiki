@@ -20,7 +20,7 @@ categoryId long,categoryRank:int categoryTitle:String| CREATE (201) | BAD_REQUES
 ***
 ## Lee una categoria **GET /categories/{id}**
 
-Ejemplo : **GET/categories/1
+Ejemplo : **GET/categories/1**
 
 Paramaetro | Respuesta | Respuesta si id no existe, id no es long
 -----------|-----------|-------------
@@ -45,7 +45,7 @@ userId:long, userName:String, categoryId: long| CREATE (201) | BAD_REQUEST(400) 
 ***
 ## Lee una categoria **GET /categories/{id}**
 
-Ejemplo : **GET/employees/1
+Ejemplo : **GET/employees/1**
 
 Paramaetro | Respuesta | Respuesta si id no existe, id no es long
 -----------|-----------|-------------
@@ -54,7 +54,7 @@ Paramaetro | Respuesta | Respuesta si id no existe, id no es long
 ***
 ## Lista de categorias **GET /categories**
 
-Ejemplo : **GET/categories
+Ejemplo : **GET/categories**
 
 Paramaetro | Respuesta | 
 -----------|-----------|
