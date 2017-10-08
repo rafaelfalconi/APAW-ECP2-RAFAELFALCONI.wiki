@@ -15,7 +15,7 @@ Admite varias veces la misma categoria, pero no llamadas sin cateogria o categor
 ### Ejemplo : **POST/categories{15:Marketing}**
 Entrada | Respuesta | Respuesta sin categoria
 --------|-----------|------------------------
-categorRank:int categoryTitle:String| CREATE (201) | BAD_REQUEST(400) {"error"="CategoryFieldInvalidException"}
+categoryId long,categoryRank:int categoryTitle:String| CREATE (201) | BAD_REQUEST(400) {"error"="CategoryFieldInvalidException"}
 
 ***
 ## Lee una categoria **GET /categories/{id}**
@@ -34,6 +34,12 @@ Ejemplo : **GET/categories/2
 Paramaetro | Respuesta | 
 -----------|-----------|
 --|OK(200) [{"id":1."rank":1,"title":"Marketing"},{"id":2."rank":2,"title":"Sistemas"}]|
+
+***
+### Ejemplo : **POST/categories{15:Marketing}**
+Entrada | Respuesta | Respuesta sin categoria
+--------|-----------|------------------------
+userId:long, userName:String,userActive:boolean, categoryId: long| CREATE (201) | BAD_REQUEST(400) {"error"="CategoryFieldInvalidException"}
 
 
 
