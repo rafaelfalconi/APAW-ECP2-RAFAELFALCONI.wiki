@@ -29,7 +29,7 @@ Paramaetro | Respuesta | Respuesta si id no existe, id no es long
 ***
 ## Lista de categorias **GET /categories**
 
-Ejemplo : **GET/categories
+Ejemplo : **GET/categories**
 
 Paramaetro | Respuesta | 
 -----------|-----------|
